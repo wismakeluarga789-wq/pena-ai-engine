@@ -1738,7 +1738,7 @@ async function buatNovel() {
             premis.trim(),
 
           target_bab:
-            null,
+            30,
 
           bab_selesai:
             0,
